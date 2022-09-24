@@ -29,6 +29,6 @@ App partially powered by ignite  [InfiniteRed/Ignite](https://github.com/infinit
 ![no_results](https://lh3.googleusercontent.com/d/19zd-M0GjwYjyCBdm9luxKSqhcrOfYN2f | width=100)
 ![error](https://lh3.googleusercontent.com/d/1KvxrtXx8ElArla0AFepz91g7JlFzwTwa | width=100)
 
-<img src="https://lh3.googleusercontent.com/d/1IyHIUwmD9rTjMnX_11yaTNBYwyJcufff" alt="search_results" width="200">
-
+<img src="https://lh3.googleusercontent.com/d/1IyHIUwmD9rTjMnX_11yaTNBYwyJcufff" alt="search_results" width="300">
+<img src="https://lh3.googleusercontent.com/d/1IyHIUwmD9rTjMnX_11yaTNBYwyJcufff" alt="search_results" width="300">
 
