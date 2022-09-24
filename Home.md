@@ -25,6 +25,6 @@ App partially powered by ignite  [InfiniteRed/Ignite](https://github.com/infinit
 * component <RepoItem> tests with react-native-testing-library
 
 ![search_results](https://lh3.googleusercontent.com/d/1IyHIUwmD9rTjMnX_11yaTNBYwyJcufff)
-![details](https://lh3.googleusercontent.com/d/1KvxrtXx8ElArla0AFepz91g7JlFzwTwa)
+![details](https://lh3.googleusercontent.com/d/1FQ94OpAZP7Vrl09rwt47nrM3vmRHnwnA)
 ![no_results](https://lh3.googleusercontent.com/d/19zd-M0GjwYjyCBdm9luxKSqhcrOfYN2f)
-![error](https://lh3.googleusercontent.com/d/1IyHIUwmD9rTjMnX_11yaTNBYwyJcufff)
+![error](https://lh3.googleusercontent.com/d/1KvxrtXx8ElArla0AFepz91g7JlFzwTwa)
