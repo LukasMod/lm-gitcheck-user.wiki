@@ -24,11 +24,8 @@ App partially powered by ignite  [InfiniteRed/Ignite](https://github.com/infinit
 * helper unit test with jest
 * component <RepoItem> tests with react-native-testing-library
 
-![search_results](https://lh3.googleusercontent.com/d/1IyHIUwmD9rTjMnX_11yaTNBYwyJcufff | width=100)
-![details](https://lh3.googleusercontent.com/d/1FQ94OpAZP7Vrl09rwt47nrM3vmRHnwnA | width=100)
-![no_results](https://lh3.googleusercontent.com/d/19zd-M0GjwYjyCBdm9luxKSqhcrOfYN2f | width=100)
-![error](https://lh3.googleusercontent.com/d/1KvxrtXx8ElArla0AFepz91g7JlFzwTwa | width=100)
-
-<img src="https://lh3.googleusercontent.com/d/1IyHIUwmD9rTjMnX_11yaTNBYwyJcufff" alt="search_results" width="300">
-<img src="https://lh3.googleusercontent.com/d/1IyHIUwmD9rTjMnX_11yaTNBYwyJcufff" alt="search_results" width="300">
+<img src="https://lh3.googleusercontent.com/d/1IyHIUwmD9rTjMnX_11yaTNBYwyJcufff" alt="search results" width="300">
+<img src="https://lh3.googleusercontent.com/d/1FQ94OpAZP7Vrl09rwt47nrM3vmRHnwnA" alt="details" width="300">
+<img src="https://lh3.googleusercontent.com/d/19zd-M0GjwYjyCBdm9luxKSqhcrOfYN2f" alt="no results" width="300">
+<img src="https://lh3.googleusercontent.com/d/1KvxrtXx8ElArla0AFepz91g7JlFzwTwa" alt="error" width="300">
 
